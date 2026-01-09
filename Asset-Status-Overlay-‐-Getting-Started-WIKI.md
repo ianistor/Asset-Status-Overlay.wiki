@@ -4,7 +4,7 @@ Welcome to the Asset-Status-Overlay wiki!
 
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/fced3302-b6d4-444a-97b7-6c6d81bf8cef" />
 
-**Quick Links:** F.A.Q | Bug Report Template | Feature Request Template | Fab Link
+**Quick Links:** [FAQ](https://github.com/ianistor/Asset-Status-Overlay/wiki/Frequently-Asked-Question) | [Bug Reporting](https://github.com/ianistor/Asset-Status-Overlay/blob/main/report_bug_process.md) | [Feature Request](https://github.com/ianistor/Asset-Status-Overlay/blob/main/feature_request_process.md) | [Fab Link](https://fab.com/s/d783d916db7e)
 
 # Overview
 
