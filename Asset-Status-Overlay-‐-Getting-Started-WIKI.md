@@ -8,7 +8,7 @@ Welcome to the Asset-Status-Overlay wiki!
 
 # Overview
 
-The Asset Status Overlay plugin adds visual status indicators to assets in the Unreal Editor's Content Browser and also ships with a level debug view to see those statuses as color overlays. It allows content creators and teams to track the production status of assets through customizable text overlays that appear directly on asset thumbnails.
+The Asset Status Overlay plugin adds visual status indicators to assets in the Unreal Editor's Content Browser and also comes with a level debug vizualization to see those statuses as color overlays. It allows content creators and teams to track the production status of assets through customizable text overlays that appear directly on asset thumbnails.
 
 # Installation
 Enable the plugin in Edit → Plugins → Editor → Asset Status Overlay
