@@ -4,6 +4,7 @@ Welcome to the Asset-Status-Overlay wiki!
 
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/fced3302-b6d4-444a-97b7-6c6d81bf8cef" />
 
+**Quick Links:** F.A.Q | Bug Report Template | Feature Request Template | Fab Link
 
 # Overview
 
@@ -30,6 +31,7 @@ You have access to customize the following:
 * Quick actor status assignation in Content Browser via context menu
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/6c077a69-4da3-41ed-9956-8b5b71218cee" />
 
+* Bulk assign status / or removal is supported
 * Quick status removal via context menu
  
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/4393e30d-bbcc-49ec-b65b-e86a24c53188" />
@@ -46,6 +48,27 @@ You have access to customize the following:
 ! Considering the actor overlay is done on actor level when it comes to multiple materials the overlay does an average of all material statuses colors.
 
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/4cc05bac-efd8-40fb-a7fe-619490011a96" />
+
+# Tips and best practices
+
+* To refresh thumbnail overlay display: Change folders and come back or refresh the Content Browser view style (this will force the thumbnail overlay to refresh)
+
+* Establish consistent status naming conventions
+* Use distinct colors for different status levels
+* Update statuses as assets progress through pipeline
+* Configure status options before wide team usage 
+
+
+# Technical Details
+
+Status is stored as "AssetStatus" metadata tag
+No additional files or databases required
+Clean removal via metadata tag deletion
+
+# Requirements
+Unreal Engine 5.6 and 5.7 (Tested only on these two)
+Editor Scripting Utilities plugin (auto-enabled)
+
 
 
 
